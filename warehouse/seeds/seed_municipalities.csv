@@ -1,0 +1,6 @@
+municipality_id,treasury_unit_code,municipality_name,unit_type,county,population,taxable_value_usd
+essexville,092020,City of Essexville,city,Bay,3339,
+bay-city,092010,City of Bay City,city,Bay,32661,
+hampton-twp,092080,Hampton Charter Township,township,Bay,9297,
+bangor-twp,092050,Bangor Charter Township,township,Bay,14268,
+pinconning,092030,City of Pinconning,city,Bay,1131,

@@ -1,0 +1,5 @@
+municipality_id,fiscal_year,fund,source_label,statement_side,amount_usd,is_budget
+essexville,2024,general,Property taxes,revenue,,false
+essexville,2024,general,State revenue sharing,revenue,,false
+essexville,2024,general,Police department,expenditure,,false
+essexville,2024,general,Fire department,expenditure,,false

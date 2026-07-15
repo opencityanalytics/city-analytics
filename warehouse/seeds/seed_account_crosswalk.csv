@@ -1,0 +1,12 @@
+account_category_id,f65_line_code,source_label,statement_side,level_1,level_2,level_3
+rev-prop-tax,,Property taxes,revenue,Taxes,Property Taxes,
+rev-state-share,,State revenue sharing,revenue,Intergovernmental,State Revenue Sharing,
+rev-charges,,Charges for services,revenue,Charges for Services,,
+rev-other,,Other revenue,revenue,Other,,
+exp-police,,Police department,expenditure,Public Safety,Police,
+exp-fire,,Fire department,expenditure,Public Safety,Fire,
+exp-dpw,,Public works,expenditure,Public Works,,
+exp-genl-govt,,General government,expenditure,General Government,,
+exp-parks,,Parks and recreation,expenditure,Culture & Recreation,Parks,
+exp-debt,,Debt service,expenditure,Debt Service,,
+unmapped,,UNMAPPED,unknown,Unmapped,,

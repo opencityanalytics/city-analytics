@@ -1,0 +1,7 @@
+version: 2
+models:
+  - name: fct_spend_summary
+    description: Canonical grain — one row per municipality/year/category/side (actuals).
+  - name: fct_spend_per_capita
+  - name: fct_budget_vs_actual
+  - name: fct_peer_comparison

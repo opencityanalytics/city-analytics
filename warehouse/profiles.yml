@@ -1,0 +1,15 @@
+# Local dev profile — DuckDB, zero cost, zero infra.
+# Move this to ~/.dbt/profiles.yml or set DBT_PROFILES_DIR=.
+city_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: city_analytics.duckdb
+      threads: 4
+    # prod (later): swap to BigQuery free tier
+    # prod:
+    #   type: bigquery
+    #   method: oauth
+    #   project: city-analytics-prod
+    #   dataset: analytics

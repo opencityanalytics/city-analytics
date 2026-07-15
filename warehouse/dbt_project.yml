@@ -1,0 +1,29 @@
+name: city_analytics
+version: 0.1.0
+profile: city_analytics
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+models:
+  city_analytics:
+    staging:
+      +materialized: view
+      +schema: staging
+    core:
+      +materialized: table
+      +schema: core
+    marts:
+      +materialized: table
+      +schema: marts
+
+seeds:
+  city_analytics:
+    +schema: raw
+    seed_f65_essexville:
+      +column_types:
+        amount_usd: DECIMAL(18,2)
+    seed_account_crosswalk:
+      +quote_columns: true

@@ -1,0 +1,15 @@
+version: 2
+models:
+  - name: dim_municipality
+    columns:
+      - name: municipality_id
+        tests: [unique, not_null]
+  - name: dim_account_category
+    description: Canonical account hierarchy crosswalk — the core IP.
+    columns:
+      - name: account_category_id
+        tests: [not_null]
+  - name: int_line_items_mapped
+    description: >
+      Staged line items joined to crosswalk. Unmatched labels map to 'unmapped'
+      so source totals always reconcile.

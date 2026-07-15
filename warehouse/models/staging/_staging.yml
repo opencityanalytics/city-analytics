@@ -1,0 +1,13 @@
+version: 2
+models:
+  - name: stg_f65__line_items
+    description: One row per municipality / fiscal year / fund / source line item.
+    columns:
+      - name: municipality_id
+        tests: [not_null]
+      - name: fiscal_year
+        tests: [not_null]
+      - name: statement_side
+        tests:
+          - accepted_values:
+              values: ['revenue', 'expenditure']
